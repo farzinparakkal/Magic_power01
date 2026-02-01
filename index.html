@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gesture Vortex Builder</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+</head>
+<body>
+  <div id="app">
+    <canvas id="scene"></canvas>
+    <div id="hud">
+      <div class="title">Gesture-controlled 3D Vortex</div>
+      <div class="instructions">
+        <div><strong>Pinch</strong>: Create/move vortex</div>
+        <div><strong>Open palm</strong>: Boost vortex strength</div>
+        <div><strong>Fist</strong>: Dissipate vortex</div>
+        <div><strong>Rock sign</strong>: Blast particles</div>
+        <div><strong>Tip</strong>: Move your hand closer/farther to adjust depth</div>
+      </div>
+      <div id="status">
+        <span id="statusText">Initializing...</span>
+      </div>
+    </div>
+  </div>
+
+  <video id="input_video" playsinline style="display:none"></video>
+  <canvas id="landmarks" class="overlay"></canvas>
+
+  <script src="app.js"></script>
+</body>
+</html>
